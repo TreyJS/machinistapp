@@ -3,4 +3,6 @@ Open index.html in a browser for a local preview. To install on iPhone, publish 
 
 V4.2: Edge depth defaults and expanded Haas reference.
 
-V4.3: Favorites manager and material density presets.
+V4.4: Favorites manager and material density presets.
+
+Version 4.6: swipe right from the left edge to go back.
